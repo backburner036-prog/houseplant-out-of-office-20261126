@@ -39,6 +39,8 @@ not decoration. 96 characters, under the 120 cap.
 from pathlib import Path
 
 TEXT = "Out of office until watered. I am a succulent: I forgot you first, and I will forget you longer."
+# Premis sukulen: tanaman yang justru bertahan karena diabaikan, jadi ia membalas lupa duluan.
+# Batas 120 karakter: entri 96 karakter, masih di bawah cap dan target 100.
 
 OUT = Path("/output/entry.txt")
 
